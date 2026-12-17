@@ -5,9 +5,10 @@ Web-App zur Recherche, Bewertung und Verwaltung von B2B-Leads in Baden-Württemb
 ## Funktionen
 - Volltextsuche, Stadt-/Branchenfilter und Akquise-Status
 - Priorisierung nach Ströer-Werbepotenzial und Vorschläge für passende Werbeprodukte
-- Einzelrecherche oder BW-Städtepaket (mehrere größere Städte nacheinander)
-- Übernahme öffentlich kartierter OSM-Gewerbeobjekte mit vorhandenen Website-/Telefon-/E-Mail-Tags
-- CSV-Import und CSV-Export
+- Einzelrecherche oder BW-Städtepaket über OpenStreetMap/Overpass
+- Entscheidermanagement je Unternehmen: Name, Funktion, geschäftliche Durchwahl, geschäftliche E-Mail, Kontaktquelle, Quellen-URL und Prüfdatum
+- Direkter öffentlicher Suchlink für Geschäftsführer-/Ansprechpartner-Recherche je Unternehmen
+- CSV-Import und CSV-Export inklusive Entscheiderfeldern
 - Manuelle Lead-Erfassung und Bearbeitung
 - Lokale Speicherung im Browser (localStorage); kein Server und keine Zugangsdaten erforderlich
 
@@ -17,8 +18,11 @@ Web-App zur Recherche, Bewertung und Verwaltung von B2B-Leads in Baden-Württemb
 2. Deploy from a branch → main → / (root)
 3. Speichern.
 
+## Entscheiderdaten
+Die App stellt Felder und Rechercheverknüpfungen zur Dokumentation von Entscheidern bereit. Sie sammelt oder verifiziert keine personenbezogenen Daten automatisch und enthält keine erfundenen Geschäftsführer oder Kontaktdaten. Nutze für jeden Eintrag eine belastbare öffentliche Quelle und speichere das Prüfdatum. Der Suchlink öffnet eine Websuche, deren Treffer du selbst prüfen musst.
+
 ## Datenabdeckung und Grenzen
-Es gibt keine einzelne öffentlich zugängliche, vollständige Echtzeitliste sämtlicher Unternehmen in Baden-Württemberg. Das BW-Städtepaket fragt einen definierten Satz größerer Städte und ausgewählte OSM-Gewerbetypen nacheinander ab. Es erfasst damit ausdrücklich NICHT alle Gemeinden und NICHT alle Unternehmen. OpenStreetMap ist community-gepflegt; Abdeckung, Aktualität und Kontaktdaten variieren. Entscheider-/Geschäftsführerdaten werden nicht aus OSM bezogen oder erfunden. Für eine umfassende Abdeckung sind zusätzliche rechtmäßig nutzbare Datenlieferanten oder Registerzugänge erforderlich.
+Es gibt keine einzelne öffentlich zugängliche, vollständige Echtzeitliste sämtlicher Unternehmen in Baden-Württemberg. Das BW-Städtepaket fragt einen definierten Satz größerer Städte und ausgewählte OSM-Gewerbetypen nacheinander ab. Es erfasst damit ausdrücklich NICHT alle Gemeinden und NICHT alle Unternehmen. OpenStreetMap ist community-gepflegt; Abdeckung, Aktualität und Kontaktdaten variieren. Für eine umfassende Abdeckung sind zusätzliche rechtmäßig nutzbare Datenlieferanten oder Registerzugänge erforderlich.
 
 Weitere Recherchequellen:
 - https://www.openstreetmap.org/
